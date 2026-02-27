@@ -24,9 +24,15 @@ def main():
                         help='Total batch size for all GPUs')
     parser.add_argument('--lr', type=float, default=cfg.LR,
                         help='Initial learning rate')
-    parser.add_argument('--model_name', type=str, required=True,
-                        help='Name for saving the best model')
+    # parser.add_argument('--model_name', type=str, required=True,
+    #                     help='Name for saving the best model')
     args = parser.parse_args()
+
+    # --- 自动拼接模型名称 ---
+    auto_model_name = f"{cfg.MODEL_TYPE}_{cfg.DATA_MODE}_{cfg.TRANSFORM_METHOD}_model"
+    print(f"============================================================")
+    print(f"🚀 Auto-generated model name: {auto_model_name}")
+    print(f"============================================================")
 
     set_seed(42)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -65,7 +71,8 @@ def main():
             shuffle=shuffle,
             # 将 num_workers 调大，保证 CPU 读取图片的速度能喂饱 4 张 GPU
             num_workers=8 if n_gpus > 1 else 4,
-            pin_memory=True
+            pin_memory=True,
+            drop_last=(phase == 'train')
         )
 
     # 初始化模型
@@ -94,7 +101,8 @@ def main():
         num_epochs=args.epochs,
         learning_rate=args.lr,
         checkpoint_dir='checkpoints',
-        model_name=args.model_name
+        model_name=auto_model_name,
+        clip_grad=1.0
     )
     print(f"\n✅ Best model saved at: {best_model_path}")
 
@@ -106,7 +114,7 @@ def main():
     # 既然我们是用 DataParallel 包装的模型，直接 load 进去是完美匹配的
     model.load_state_dict(torch.load(best_model_path))
 
-    evaluate(model, dataloaders['test'], device, output_dir=f'outputs_{args.model_name}')
+    evaluate(model, dataloaders['test'], device, output_dir=f'outputs_{auto_model_name}')
 
 
 if __name__ == '__main__':

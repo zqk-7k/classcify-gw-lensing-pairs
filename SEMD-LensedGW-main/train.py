@@ -8,7 +8,8 @@ from sklearn.metrics import roc_auc_score
 
 def train(model, dataloaders, device,
           num_epochs=10, learning_rate=1e-4,
-          checkpoint_dir='checkpoints', model_name='best_model'):
+          checkpoint_dir='checkpoints', model_name='best_model',
+          clip_grad=None):
 
     os.makedirs(checkpoint_dir, exist_ok=True)
     criterion = nn.CrossEntropyLoss(label_smoothing=0.1)

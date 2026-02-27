@@ -1,0 +1,42 @@
+
+以下均为CQT的结果：
+加上噪声的结果
+Epoch 88/150
+  Train loss: 0.3205, acc: 0.9229
+  Val   loss: 0.2874, acc: 0.9440, AUC: 0.9903
+  [Saved Best] checkpoints/SIS_noisy_cqt_model.pth
+
+
+Test Accuracy: 0.9104
+Lensed predictions saved to   output_SIS_noisy_cqt_model_res/lensed_results.txt
+Unlensed predictions saved to output_SIS_noisy_cqt_model_res/unlensed_results.txt
+Confusion matrix saved to output_SIS_noisy_cqt_model_res/confusion_matrix.png
+Smoothed ROC data saved to output_SIS_noisy_cqt_model_res/roc_data.txt
+Zoomed ROC curve saved to output_SIS_noisy_cqt_model_res/roc_curve_zoom.png
+
+
+纯信号的结果
+
+Train loss: 0.2259, acc: 0.9888
+Val   loss: 0.2188, acc: 0.9888, AUC: 0.9997
+[Saved Best] checkpoints/SIS_pure_cqt_model.pth
+Epoch 122/150
+Train loss: 0.2222, acc: 0.9904
+Val   loss: 0.2249, acc: 0.9856, AUC: 0.9994
+Epoch 123/150
+
+
+
+Training complete. Best val AUC: 0.9997
+
+Best model saved at: checkpoints/SIS_pure_cqt_model.pth
+/root/qkzhang/SEMD-LensedGW-main/main.py:83: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(best_model_path, map_location=device))
+Loaded best model for evaluation. Evaluating on test set...
+Test Accuracy: 0.9776
+Lensed predictions saved
+
+
+————————————————————————————————————————————————————————————————————-
+切割线
+以下均为mel的结果：

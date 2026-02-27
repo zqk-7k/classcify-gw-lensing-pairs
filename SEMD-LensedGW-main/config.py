@@ -12,7 +12,7 @@ MODEL_TYPE = "SIS"        # "SIS" 或 "PM"
 USE_DDP     = True        # 是否开启分布式训练
 N_GPUS      = 4           # 显卡数量
 BATCH_SIZE  = 64          # 单卡 Batch Size (总 Batch = 64 * 4 = 256)
-EPOCHS      = 300
+EPOCHS      = 10
 LR          = 1e-5        # 二分类通常学习率要低一点
 WEIGHT_DECAY= 1e-4
 

@@ -1,0 +1,229 @@
+nohup: ignoring input
+[Init] DDP=True, Mode=noisy, Model=SIS
+[Config] Indep Roll=True, Neg Ratio={'diff_event': 0.7, 'noise': 0.3}
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_1.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_2.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/Unlensed_data_0222/unlensed_data_strain.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_1.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_2.npy ...
+[Data] Train samples: 4000 (Dynamic), Val samples: 500 (Fixed)
+[Model] BinaryPeriodicResNet1D | In=2 | Base=128
+[Data] Mapping /root/autodl-tmp/qkzhang/Unlensed_data_0222/unlensed_data_strain.npy ...
+[Model] BinaryPeriodicResNet1D | In=2 | Base=128
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_1.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_2.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/Unlensed_data_0222/unlensed_data_strain.npy ...
+[Model] BinaryPeriodicResNet1D | In=2 | Base=128
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_1.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/SIS_data_0222/SIS_data_strain_2.npy ...
+[Data] Mapping /root/autodl-tmp/qkzhang/Unlensed_data_0222/unlensed_data_strain.npy ...
+[Model] BinaryPeriodicResNet1D | In=2 | Base=128
+Ep 1: Tr_Loss=0.7483 Acc=0.5470 | Va_Loss=0.6803 Acc=0.5785 AUC=0.6368
+  --> Saved Best Model
+Ep 2: Tr_Loss=0.6357 Acc=0.6295 | Va_Loss=0.9793 Acc=0.5150 AUC=0.5793
+Ep 3: Tr_Loss=0.5732 Acc=0.7018 | Va_Loss=2.7602 Acc=0.5900 AUC=0.6255
+  --> Saved Best Model
+Ep 4: Tr_Loss=0.5742 Acc=0.6942 | Va_Loss=0.6177 Acc=0.6845 AUC=0.7689
+  --> Saved Best Model
+Ep 5: Tr_Loss=0.5018 Acc=0.7515 | Va_Loss=0.5967 Acc=0.7005 AUC=0.7825
+  --> Saved Best Model
+Ep 6: Tr_Loss=0.4729 Acc=0.7743 | Va_Loss=0.4802 Acc=0.7750 AUC=0.8668
+  --> Saved Best Model
+Ep 7: Tr_Loss=0.4633 Acc=0.7780 | Va_Loss=0.5241 Acc=0.7435 AUC=0.8397
+Ep 8: Tr_Loss=0.4415 Acc=0.7847 | Va_Loss=0.6655 Acc=0.6905 AUC=0.8624
+Ep 9: Tr_Loss=0.4330 Acc=0.7895 | Va_Loss=0.5904 Acc=0.7260 AUC=0.8626
+Ep 10: Tr_Loss=0.4237 Acc=0.8033 | Va_Loss=0.8910 Acc=0.6690 AUC=0.8125
+Ep 11: Tr_Loss=0.4361 Acc=0.7897 | Va_Loss=0.6199 Acc=0.7175 AUC=0.8539
+Ep 12: Tr_Loss=0.4237 Acc=0.8045 | Va_Loss=0.5046 Acc=0.7660 AUC=0.8524
+Ep 13: Tr_Loss=0.4133 Acc=0.8000 | Va_Loss=0.7999 Acc=0.6710 AUC=0.8391
+Ep 14: Tr_Loss=0.4102 Acc=0.8045 | Va_Loss=0.8069 Acc=0.6520 AUC=0.8537
+Ep 15: Tr_Loss=0.4075 Acc=0.8120 | Va_Loss=0.7752 Acc=0.6650 AUC=0.8639
+Ep 16: Tr_Loss=0.3832 Acc=0.8255 | Va_Loss=0.4934 Acc=0.7650 AUC=0.8882
+Ep 17: Tr_Loss=0.3874 Acc=0.8240 | Va_Loss=0.6505 Acc=0.7090 AUC=0.8722
+Ep 18: Tr_Loss=0.4005 Acc=0.8207 | Va_Loss=0.4584 Acc=0.7745 AUC=0.8953
+Ep 19: Tr_Loss=0.4095 Acc=0.8018 | Va_Loss=0.7030 Acc=0.6510 AUC=0.8295
+Ep 20: Tr_Loss=0.4019 Acc=0.8130 | Va_Loss=2.1996 Acc=0.5120 AUC=0.7861
+Ep 21: Tr_Loss=0.3856 Acc=0.8215 | Va_Loss=0.4103 Acc=0.8120 AUC=0.9147
+  --> Saved Best Model
+Ep 22: Tr_Loss=0.3832 Acc=0.8238 | Va_Loss=0.3890 Acc=0.8160 AUC=0.9044
+  --> Saved Best Model
+Ep 23: Tr_Loss=0.3928 Acc=0.8242 | Va_Loss=1.9320 Acc=0.5645 AUC=0.7743
+Ep 24: Tr_Loss=0.3875 Acc=0.8225 | Va_Loss=0.4028 Acc=0.8205 AUC=0.9060
+  --> Saved Best Model
+Ep 25: Tr_Loss=0.3852 Acc=0.8220 | Va_Loss=1.9160 Acc=0.5405 AUC=0.7761
+Ep 26: Tr_Loss=0.3949 Acc=0.8150 | Va_Loss=1.1599 Acc=0.5920 AUC=0.8188
+Ep 27: Tr_Loss=0.3755 Acc=0.8335 | Va_Loss=0.4686 Acc=0.7705 AUC=0.9160
+Ep 28: Tr_Loss=0.3621 Acc=0.8355 | Va_Loss=0.4412 Acc=0.7990 AUC=0.8975
+Ep 29: Tr_Loss=0.3787 Acc=0.8238 | Va_Loss=0.4538 Acc=0.7915 AUC=0.8810
+Ep 30: Tr_Loss=0.3621 Acc=0.8367 | Va_Loss=1.0630 Acc=0.5860 AUC=0.8660
+Ep 31: Tr_Loss=0.3687 Acc=0.8337 | Va_Loss=0.6283 Acc=0.7010 AUC=0.8937
+Ep 32: Tr_Loss=0.3546 Acc=0.8395 | Va_Loss=0.7060 Acc=0.6910 AUC=0.8794
+Ep 33: Tr_Loss=0.3476 Acc=0.8442 | Va_Loss=0.3999 Acc=0.8290 AUC=0.9145
+  --> Saved Best Model
+Ep 34: Tr_Loss=0.3793 Acc=0.8312 | Va_Loss=1.5939 Acc=0.5100 AUC=0.8504
+Ep 35: Tr_Loss=0.3666 Acc=0.8285 | Va_Loss=0.6806 Acc=0.7095 AUC=0.8850
+Ep 36: Tr_Loss=0.3443 Acc=0.8430 | Va_Loss=0.3565 Acc=0.8345 AUC=0.9218
+  --> Saved Best Model
+Ep 37: Tr_Loss=0.3547 Acc=0.8435 | Va_Loss=2.3871 Acc=0.5340 AUC=0.7992
+Ep 38: Tr_Loss=0.3776 Acc=0.8205 | Va_Loss=1.4130 Acc=0.5335 AUC=0.8630
+Ep 39: Tr_Loss=0.3420 Acc=0.8447 | Va_Loss=0.4138 Acc=0.8100 AUC=0.9271
+Ep 40: Tr_Loss=0.3534 Acc=0.8432 | Va_Loss=0.3700 Acc=0.8310 AUC=0.9266
+Ep 41: Tr_Loss=0.3392 Acc=0.8508 | Va_Loss=1.1039 Acc=0.6075 AUC=0.8622
+Ep 42: Tr_Loss=0.3505 Acc=0.8383 | Va_Loss=0.3472 Acc=0.8485 AUC=0.9274
+  --> Saved Best Model
+Ep 43: Tr_Loss=0.3397 Acc=0.8418 | Va_Loss=0.5589 Acc=0.7210 AUC=0.9057
+Ep 44: Tr_Loss=0.3313 Acc=0.8498 | Va_Loss=0.6516 Acc=0.7515 AUC=0.9047
+Ep 45: Tr_Loss=0.3223 Acc=0.8525 | Va_Loss=1.3488 Acc=0.5990 AUC=0.8059
+Ep 46: Tr_Loss=0.3338 Acc=0.8543 | Va_Loss=0.4956 Acc=0.7750 AUC=0.9145
+Ep 47: Tr_Loss=0.3379 Acc=0.8505 | Va_Loss=0.4948 Acc=0.7755 AUC=0.9089
+Ep 48: Tr_Loss=0.3272 Acc=0.8498 | Va_Loss=0.6466 Acc=0.7355 AUC=0.8879
+Ep 49: Tr_Loss=0.3280 Acc=0.8580 | Va_Loss=0.4133 Acc=0.8025 AUC=0.9006
+Ep 50: Tr_Loss=0.3100 Acc=0.8637 | Va_Loss=0.3204 Acc=0.8495 AUC=0.9387
+  --> Saved Best Model
+Ep 51: Tr_Loss=0.3365 Acc=0.8510 | Va_Loss=0.6734 Acc=0.7190 AUC=0.9161
+Ep 52: Tr_Loss=0.3301 Acc=0.8523 | Va_Loss=0.3630 Acc=0.8265 AUC=0.9320
+Ep 53: Tr_Loss=0.3345 Acc=0.8505 | Va_Loss=0.9308 Acc=0.5960 AUC=0.9105
+Ep 54: Tr_Loss=0.3198 Acc=0.8585 | Va_Loss=1.9250 Acc=0.5365 AUC=0.8523
+Ep 55: Tr_Loss=0.3210 Acc=0.8605 | Va_Loss=0.3877 Acc=0.8320 AUC=0.9298
+Ep 56: Tr_Loss=0.3127 Acc=0.8648 | Va_Loss=0.4219 Acc=0.8140 AUC=0.9278
+Ep 57: Tr_Loss=0.3201 Acc=0.8500 | Va_Loss=0.5744 Acc=0.7080 AUC=0.9289
+Ep 58: Tr_Loss=0.3059 Acc=0.8675 | Va_Loss=0.9572 Acc=0.6030 AUC=0.8834
+Ep 59: Tr_Loss=0.3266 Acc=0.8505 | Va_Loss=0.3273 Acc=0.8585 AUC=0.9341
+  --> Saved Best Model
+Ep 60: Tr_Loss=0.3383 Acc=0.8487 | Va_Loss=1.0145 Acc=0.6520 AUC=0.8944
+Ep 61: Tr_Loss=0.3248 Acc=0.8487 | Va_Loss=0.5718 Acc=0.7770 AUC=0.9236
+Ep 62: Tr_Loss=0.3028 Acc=0.8630 | Va_Loss=0.6196 Acc=0.7635 AUC=0.9046
+Ep 63: Tr_Loss=0.3289 Acc=0.8540 | Va_Loss=0.4166 Acc=0.8010 AUC=0.9189
+Ep 64: Tr_Loss=0.3030 Acc=0.8663 | Va_Loss=0.6727 Acc=0.7060 AUC=0.9198
+Ep 65: Tr_Loss=0.3084 Acc=0.8615 | Va_Loss=0.9828 Acc=0.6350 AUC=0.9214
+Ep 66: Tr_Loss=0.3025 Acc=0.8665 | Va_Loss=0.3225 Acc=0.8595 AUC=0.9384
+  --> Saved Best Model
+Ep 67: Tr_Loss=0.2985 Acc=0.8700 | Va_Loss=0.3342 Acc=0.8505 AUC=0.9378
+Ep 68: Tr_Loss=0.3005 Acc=0.8670 | Va_Loss=1.0633 Acc=0.5610 AUC=0.9184
+Ep 69: Tr_Loss=0.3198 Acc=0.8550 | Va_Loss=0.3129 Acc=0.8565 AUC=0.9444
+Ep 70: Tr_Loss=0.3014 Acc=0.8677 | Va_Loss=0.4614 Acc=0.7930 AUC=0.9294
+Ep 71: Tr_Loss=0.3114 Acc=0.8638 | Va_Loss=0.4291 Acc=0.8065 AUC=0.9111
+Ep 72: Tr_Loss=0.3202 Acc=0.8498 | Va_Loss=0.6294 Acc=0.7725 AUC=0.9109
+Ep 73: Tr_Loss=0.3119 Acc=0.8593 | Va_Loss=0.4635 Acc=0.7940 AUC=0.9269
+Ep 74: Tr_Loss=0.2986 Acc=0.8685 | Va_Loss=0.3514 Acc=0.8350 AUC=0.9305
+Ep 75: Tr_Loss=0.2764 Acc=0.8800 | Va_Loss=0.9563 Acc=0.6930 AUC=0.9141
+Ep 76: Tr_Loss=0.2959 Acc=0.8675 | Va_Loss=1.4142 Acc=0.5520 AUC=0.8971
+Ep 77: Tr_Loss=0.2915 Acc=0.8702 | Va_Loss=0.5705 Acc=0.7500 AUC=0.9344
+Ep 78: Tr_Loss=0.2961 Acc=0.8745 | Va_Loss=0.4106 Acc=0.8155 AUC=0.9256
+Ep 79: Tr_Loss=0.2957 Acc=0.8683 | Va_Loss=0.4022 Acc=0.8350 AUC=0.9404
+Ep 80: Tr_Loss=0.3071 Acc=0.8643 | Va_Loss=0.3607 Acc=0.8350 AUC=0.9400
+Ep 81: Tr_Loss=0.2855 Acc=0.8733 | Va_Loss=0.4724 Acc=0.8155 AUC=0.9322
+Ep 82: Tr_Loss=0.2905 Acc=0.8700 | Va_Loss=0.3914 Acc=0.8140 AUC=0.9074
+Ep 83: Tr_Loss=0.2991 Acc=0.8650 | Va_Loss=0.2957 Acc=0.8675 AUC=0.9472
+  --> Saved Best Model
+Ep 84: Tr_Loss=0.2980 Acc=0.8665 | Va_Loss=0.3964 Acc=0.8175 AUC=0.9048
+Ep 85: Tr_Loss=0.2824 Acc=0.8765 | Va_Loss=0.3041 Acc=0.8670 AUC=0.9464
+Ep 86: Tr_Loss=0.2854 Acc=0.8792 | Va_Loss=0.4083 Acc=0.8230 AUC=0.9382
+Ep 87: Tr_Loss=0.2856 Acc=0.8775 | Va_Loss=0.3565 Acc=0.8385 AUC=0.9244
+Ep 88: Tr_Loss=0.2725 Acc=0.8813 | Va_Loss=0.3206 Acc=0.8675 AUC=0.9423
+  --> Saved Best Model
+Ep 89: Tr_Loss=0.2749 Acc=0.8792 | Va_Loss=0.8063 Acc=0.6840 AUC=0.9058
+Ep 90: Tr_Loss=0.2900 Acc=0.8647 | Va_Loss=0.3035 Acc=0.8700 AUC=0.9440
+  --> Saved Best Model
+Ep 91: Tr_Loss=0.2727 Acc=0.8822 | Va_Loss=0.3345 Acc=0.8510 AUC=0.9417
+Ep 92: Tr_Loss=0.2796 Acc=0.8815 | Va_Loss=0.3339 Acc=0.8585 AUC=0.9404
+Ep 93: Tr_Loss=0.2858 Acc=0.8777 | Va_Loss=0.9091 Acc=0.6525 AUC=0.9150
+Ep 94: Tr_Loss=0.2908 Acc=0.8785 | Va_Loss=0.5949 Acc=0.7705 AUC=0.9331
+Ep 95: Tr_Loss=0.2833 Acc=0.8767 | Va_Loss=1.1618 Acc=0.5860 AUC=0.9130
+Ep 96: Tr_Loss=0.2657 Acc=0.8810 | Va_Loss=0.3289 Acc=0.8665 AUC=0.9469
+Ep 97: Tr_Loss=0.2752 Acc=0.8815 | Va_Loss=0.4322 Acc=0.8265 AUC=0.9393
+Ep 98: Tr_Loss=0.2723 Acc=0.8805 | Va_Loss=0.7654 Acc=0.7000 AUC=0.9303
+Ep 99: Tr_Loss=0.2786 Acc=0.8780 | Va_Loss=0.4764 Acc=0.7860 AUC=0.9170
+Ep 100: Tr_Loss=0.2775 Acc=0.8770 | Va_Loss=1.4411 Acc=0.6420 AUC=0.9043
+Ep 101: Tr_Loss=0.2709 Acc=0.8803 | Va_Loss=0.5348 Acc=0.7740 AUC=0.9268
+Ep 102: Tr_Loss=0.2749 Acc=0.8820 | Va_Loss=0.5559 Acc=0.7255 AUC=0.9297
+Ep 103: Tr_Loss=0.2728 Acc=0.8805 | Va_Loss=1.0373 Acc=0.5970 AUC=0.9221
+Ep 104: Tr_Loss=0.2842 Acc=0.8802 | Va_Loss=0.5576 Acc=0.7970 AUC=0.9401
+Ep 105: Tr_Loss=0.2467 Acc=0.8905 | Va_Loss=0.6093 Acc=0.7750 AUC=0.9140
+Ep 106: Tr_Loss=0.2789 Acc=0.8780 | Va_Loss=0.3607 Acc=0.8385 AUC=0.9344
+Ep 107: Tr_Loss=0.2495 Acc=0.8925 | Va_Loss=0.2903 Acc=0.8695 AUC=0.9542
+Ep 108: Tr_Loss=0.2691 Acc=0.8858 | Va_Loss=0.3460 Acc=0.8455 AUC=0.9548
+Ep 109: Tr_Loss=0.2618 Acc=0.8850 | Va_Loss=1.4928 Acc=0.6060 AUC=0.9024
+Ep 110: Tr_Loss=0.2620 Acc=0.8848 | Va_Loss=1.5514 Acc=0.5870 AUC=0.8442
+Ep 111: Tr_Loss=0.2750 Acc=0.8803 | Va_Loss=0.2911 Acc=0.8725 AUC=0.9502
+  --> Saved Best Model
+Ep 112: Tr_Loss=0.2606 Acc=0.8920 | Va_Loss=0.2917 Acc=0.8750 AUC=0.9470
+  --> Saved Best Model
+Ep 113: Tr_Loss=0.2680 Acc=0.8860 | Va_Loss=0.3150 Acc=0.8665 AUC=0.9483
+Ep 114: Tr_Loss=0.2482 Acc=0.8938 | Va_Loss=0.3608 Acc=0.8380 AUC=0.9513
+Ep 115: Tr_Loss=0.2513 Acc=0.8910 | Va_Loss=0.3681 Acc=0.8330 AUC=0.9209
+Ep 116: Tr_Loss=0.2668 Acc=0.8800 | Va_Loss=0.4157 Acc=0.8245 AUC=0.9341
+Ep 117: Tr_Loss=0.2560 Acc=0.8885 | Va_Loss=0.3957 Acc=0.8075 AUC=0.9182
+Ep 118: Tr_Loss=0.2489 Acc=0.8968 | Va_Loss=0.9318 Acc=0.6155 AUC=0.9181
+Ep 119: Tr_Loss=0.2578 Acc=0.8882 | Va_Loss=0.3234 Acc=0.8515 AUC=0.9445
+Ep 120: Tr_Loss=0.2518 Acc=0.8902 | Va_Loss=0.3335 Acc=0.8435 AUC=0.9541
+Ep 121: Tr_Loss=0.2510 Acc=0.8955 | Va_Loss=1.8590 Acc=0.5670 AUC=0.9070
+Ep 122: Tr_Loss=0.2710 Acc=0.8837 | Va_Loss=0.8283 Acc=0.6290 AUC=0.9414
+Ep 123: Tr_Loss=0.2548 Acc=0.8890 | Va_Loss=1.6428 Acc=0.5550 AUC=0.9289
+Ep 124: Tr_Loss=0.2519 Acc=0.8915 | Va_Loss=0.3423 Acc=0.8630 AUC=0.9389
+Ep 125: Tr_Loss=0.2422 Acc=0.8945 | Va_Loss=0.5183 Acc=0.7940 AUC=0.9415
+Ep 126: Tr_Loss=0.2527 Acc=0.8938 | Va_Loss=0.4614 Acc=0.7995 AUC=0.9198
+Ep 127: Tr_Loss=0.2567 Acc=0.8928 | Va_Loss=0.3515 Acc=0.8690 AUC=0.9489
+Ep 128: Tr_Loss=0.2336 Acc=0.8993 | Va_Loss=0.5145 Acc=0.7545 AUC=0.9493
+Ep 129: Tr_Loss=0.2229 Acc=0.9057 | Va_Loss=0.2820 Acc=0.8850 AUC=0.9546
+  --> Saved Best Model
+Ep 130: Tr_Loss=0.2408 Acc=0.9015 | Va_Loss=0.6384 Acc=0.7520 AUC=0.9559
+Ep 131: Tr_Loss=0.2664 Acc=0.8850 | Va_Loss=0.4981 Acc=0.7955 AUC=0.9479
+Ep 132: Tr_Loss=0.2652 Acc=0.8848 | Va_Loss=1.6397 Acc=0.5845 AUC=0.9096
+Ep 133: Tr_Loss=0.2647 Acc=0.8832 | Va_Loss=1.0714 Acc=0.5690 AUC=0.9129
+Ep 134: Tr_Loss=0.2565 Acc=0.8898 | Va_Loss=0.9033 Acc=0.6630 AUC=0.9414
+Ep 135: Tr_Loss=0.2529 Acc=0.8915 | Va_Loss=0.4279 Acc=0.8320 AUC=0.9426
+Ep 136: Tr_Loss=0.2371 Acc=0.9010 | Va_Loss=0.5993 Acc=0.7355 AUC=0.9448
+Ep 137: Tr_Loss=0.2371 Acc=0.9000 | Va_Loss=0.6722 Acc=0.7425 AUC=0.9398
+Ep 138: Tr_Loss=0.2310 Acc=0.8985 | Va_Loss=0.3791 Acc=0.8305 AUC=0.9293
+Ep 139: Tr_Loss=0.2400 Acc=0.8963 | Va_Loss=0.6486 Acc=0.7175 AUC=0.9314
+Ep 140: Tr_Loss=0.2445 Acc=0.8957 | Va_Loss=0.3411 Acc=0.8485 AUC=0.9512
+Ep 141: Tr_Loss=0.2355 Acc=0.9015 | Va_Loss=0.3697 Acc=0.8240 AUC=0.9240
+Ep 142: Tr_Loss=0.2522 Acc=0.8913 | Va_Loss=1.6404 Acc=0.6230 AUC=0.8923
+Ep 143: Tr_Loss=0.2498 Acc=0.8940 | Va_Loss=0.2835 Acc=0.8820 AUC=0.9575
+Ep 144: Tr_Loss=0.2541 Acc=0.8925 | Va_Loss=0.6251 Acc=0.7475 AUC=0.9340
+Ep 145: Tr_Loss=0.2385 Acc=0.8980 | Va_Loss=0.8127 Acc=0.7335 AUC=0.9080
+Ep 146: Tr_Loss=0.2344 Acc=0.9045 | Va_Loss=0.7655 Acc=0.7160 AUC=0.9390
+Ep 147: Tr_Loss=0.2439 Acc=0.8990 | Va_Loss=0.3881 Acc=0.8580 AUC=0.9476
+Ep 148: Tr_Loss=0.2347 Acc=0.9008 | Va_Loss=0.8084 Acc=0.7130 AUC=0.9035
+Ep 149: Tr_Loss=0.2349 Acc=0.8940 | Va_Loss=0.7668 Acc=0.7095 AUC=0.9502
+Ep 150: Tr_Loss=0.2345 Acc=0.8990 | Va_Loss=0.2558 Acc=0.8945 AUC=0.9615
+  --> Saved Best Model
+Ep 151: Tr_Loss=0.2199 Acc=0.9057 | Va_Loss=0.3713 Acc=0.8395 AUC=0.9591
+Ep 152: Tr_Loss=0.2287 Acc=0.9025 | Va_Loss=0.2535 Acc=0.8950 AUC=0.9623
+  --> Saved Best Model
+Ep 153: Tr_Loss=0.2478 Acc=0.8900 | Va_Loss=0.4162 Acc=0.8240 AUC=0.9569
+Ep 154: Tr_Loss=0.2285 Acc=0.9010 | Va_Loss=0.2488 Acc=0.8900 AUC=0.9630
+Ep 155: Tr_Loss=0.2353 Acc=0.9025 | Va_Loss=0.2795 Acc=0.8790 AUC=0.9562
+Ep 156: Tr_Loss=0.2141 Acc=0.9140 | Va_Loss=0.2460 Acc=0.9025 AUC=0.9644
+  --> Saved Best Model
+Ep 157: Tr_Loss=0.2241 Acc=0.9013 | Va_Loss=0.8891 Acc=0.6335 AUC=0.9403
+Ep 158: Tr_Loss=0.2244 Acc=0.9020 | Va_Loss=0.5816 Acc=0.7740 AUC=0.9405
+Ep 159: Tr_Loss=0.2146 Acc=0.9143 | Va_Loss=0.6189 Acc=0.7700 AUC=0.9475
+W0227 17:03:01.954000 3516861 site-packages/torch/distributed/elastic/agent/server/api.py:704] Received Signals.SIGHUP death signal, shutting down workers
+W0227 17:03:01.955000 3516861 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3517003 closing signal SIGHUP
+W0227 17:03:01.956000 3516861 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3517004 closing signal SIGHUP
+W0227 17:03:01.957000 3516861 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3517005 closing signal SIGHUP
+W0227 17:03:01.958000 3516861 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3517006 closing signal SIGHUP
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 260, in launch_agent
+    result = agent.run()
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/elastic/agent/server/api.py", line 696, in run
+    result = self._invoke_run(role)
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/elastic/agent/server/api.py", line 855, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/root/autodl-tmp/miniconda3/miniconda3/envs/gw_mamba/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 84, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 3516861 got signal: 1
