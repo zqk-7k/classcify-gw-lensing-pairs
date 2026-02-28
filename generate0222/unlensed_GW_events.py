@@ -25,7 +25,7 @@ import shutil
 # ==========================================
 # 【新增】全局保存路径配置
 # ==========================================
-SAVE_DIR = "/root/autodl-tmp/qkzhang/Unlensed_data_0222"
+SAVE_DIR = "/root/autodl-tmp/qkzhang/Unlensed_data_0228"
 
 if not os.path.exists(SAVE_DIR):
     os.makedirs(SAVE_DIR)
@@ -50,7 +50,7 @@ bilby.gw.cosmology.get_cosmology()  # 查看默认宇宙学模型
 
 
 # random seed
-n = 61301
+n = 22820 #61301
 # n=613
 
 

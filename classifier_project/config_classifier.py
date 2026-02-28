@@ -3,7 +3,7 @@ import os
 
 # ========================== 核心开关 ==========================
 # 1. 任务模式
-DATA_MODE  = "noisy"       # "pure" (纯信号) 或 "noisy" (信号+噪声)
+DATA_MODE  = "pure"       # "pure" (纯信号) 或 "noisy" (信号+噪声)
 MODEL_TYPE = "SIS"        # "SIS" 或 "PM"
 
 # 2. 训练配置

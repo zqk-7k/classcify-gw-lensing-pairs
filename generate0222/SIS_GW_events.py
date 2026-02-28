@@ -25,7 +25,7 @@ import shutil
 # ==========================================
 # 【新增】全局保存路径配置
 # ==========================================
-SAVE_DIR = "/root/autodl-tmp/qkzhang/SIS_data_0222"
+SAVE_DIR = "/root/autodl-tmp/qkzhang/SIS_data_0228"
 
 if not os.path.exists(SAVE_DIR):
     os.makedirs(SAVE_DIR)
@@ -51,7 +51,7 @@ bilby.gw.cosmology.get_cosmology()  # 查看默认宇宙学模型
 
 # random seed
 
-n = 6130  # lensed
+n = 238  # lensed 6130
 
 # ### 0.1 源参数
 # ### 设置单元格1.1中波源参数的采样范围
